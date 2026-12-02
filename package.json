@@ -1,1 +1,17 @@
-{"name":"blox-fruit-web","version":"1.0.0","type":"module","scripts":{"dev":"vite","build":"vite build","preview":"vite preview"},"dependencies":{"three":"^0.181.2"},"devDependencies":{"vite":"^7.1.7"}}
+{
+  "name": "blox-fruit-web",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "vite preview --host 0.0.0.0 --port $PORT"
+  },
+  "dependencies": {
+    "three": "^0.181.2"
+  },
+  "devDependencies": {
+    "vite": "^7.1.7"
+  }
+}
