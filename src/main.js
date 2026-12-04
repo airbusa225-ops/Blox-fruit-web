@@ -1,4 +1,6 @@
+import { initAuth } from './auth.js';
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.181.2/build/three.module.js';
+initAuth();
 const scene=new THREE.Scene();scene.background=new THREE.Color(0x78c9ed);scene.fog=new THREE.Fog(0x78c9ed,80,240);
 const camera=new THREE.PerspectiveCamera(62,innerWidth/innerHeight,.1,500);const renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio,1.75));renderer.setSize(innerWidth,innerHeight);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;document.querySelector('#game').appendChild(renderer.domElement);
 scene.add(new THREE.HemisphereLight(0xdff5ff,0x31506b,2));const sun=new THREE.DirectionalLight(0xffffff,2.8);sun.position.set(45,90,30);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);scene.add(sun);
